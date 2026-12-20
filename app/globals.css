@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@theme{--color-navy:#0a1033;--color-accent:#2b3fe0;--font-sans:var(--f-sans),system-ui,sans-serif;--font-serif:var(--f-serif),Georgia,serif;}
+body{font-family:var(--font-sans);color:#14172b;background:#fff;-webkit-font-smoothing:antialiased}
+em{font-family:var(--font-serif);font-style:italic;font-weight:400}
+a:focus-visible,button:focus-visible{outline:2px solid var(--color-accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.cube{--h:5rem;--a:#fff;--ta:#14172b;--b:#0a1033;--tb:#fff;display:block;height:var(--h);perspective:1100px}
+@media(min-width:768px){.cube{--h:7rem}}
+.cube-menu{--h:3.4rem;--a:#0a1033;--ta:#fff;--b:#eef0ff;--tb:#0a1033}
+.cube-in{display:block;position:relative;height:100%;transform-style:preserve-3d;transform:translateZ(calc(var(--h)/-2));transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.cube:hover .cube-in,.cube:focus-visible .cube-in{transform:translateZ(calc(var(--h)/-2)) rotateX(90deg)}
+.f{position:absolute;inset:0;display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:0 .75rem;backface-visibility:hidden}
+.f1{background:var(--a);color:var(--ta);transform:translateZ(calc(var(--h)/2))}
+.f2{background:var(--b);color:var(--tb);transform:rotateX(-90deg) translateZ(calc(var(--h)/2))}
+main,footer{transition:opacity .5s ease}
+html.fx main,html.fx footer{opacity:0}
+@keyframes dash{to{stroke-dashoffset:0}}
+@keyframes draw{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(1.5rem)}}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:no-preference){
+.dr{stroke-dasharray:1;stroke-dashoffset:1;animation:dash 1.4s cubic-bezier(.6,0,.3,1) forwards}
+.line{transform-origin:left;animation:draw 1.2s .5s cubic-bezier(.7,0,.2,1) both}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.float{animation:float 6s 3s ease-in-out infinite}}

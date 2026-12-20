@@ -1,0 +1,9 @@
+export const site={name:"Cidowave",email:"hello@cidowave.com",cal:"https://cal.com/cidowave/free-consultation"};
+export const services=[
+{slug:"web-design",title:"Website *Design & Development*",h:["Website","& *Development*"],desc:"Your website is your best salesperson. We design and build fast, modern, mobile-first websites that explain what you do clearly and turn visitors into enquiries and bookings."},
+{slug:"product-photography",title:"Product *Photography*",h:["Product","*Photography*"],desc:"Great products deserve great pictures. We shoot clean, consistent product photography for your website, catalogue and ads, so your offer looks as good as it really is."},
+{slug:"ad-campaigns",title:"Advertising *Campaigns*",h:["Advertising","*Campaigns*"],desc:"We plan, design and run advertising campaigns on the platforms your customers use, then track the results and adjust so every budget works harder."},
+{slug:"visual-identity",title:"Visual *Identity*",h:["Visual","*Identity*"],desc:"A unique visual identity makes a business memorable. We create logos, colours, typography and brand guidelines that keep every touchpoint consistent and recognisable."},
+{slug:"seo-google-profile",title:"SEO & *Google Profile*",h:["SEO","& *Google Profile*"],desc:"Customers should find you first. We optimise your website for search and set up and manage your Google Business Profile so you show up on search and on maps."},
+{slug:"website-management",title:"Website *Management*",h:["Website","*Management*"],desc:"Launching is only the start. We look after hosting, updates, backups, security and fixes, and keep your content fresh so you can focus on running your business."},
+{slug:"business-growth",title:"Business *Growth*",h:["Business","*Growth*"],desc:"We help companies scale with clear strategy, tracking and steady improvement, from the first conversation to measurable growth in leads, sales and market share."}];
