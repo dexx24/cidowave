@@ -23,3 +23,5 @@ html.fx main,html.fx footer{opacity:0}
 .line{transform-origin:left;animation:draw 1.2s .5s cubic-bezier(.7,0,.2,1) both}
 .rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
 .float{animation:float 6s 3s ease-in-out infinite}}
+@keyframes spin3{to{transform:rotateY(360deg)}}
+.spin3{animation:spin3 40s linear infinite}
