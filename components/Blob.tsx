@@ -40,5 +40,5 @@ if(u.uA.value>.02){s.spd+=(.35+s.sm*2.2-s.spd)*Math.min(1,dd*2);s.ph+=s.dy*.012;
 s.dy=0;
 s.hv+=((hit?1:0)-u.uHS.value)*70*dd-s.hv*10*dd;u.uHS.value+=s.hv*dd});
 return<mesh ref={m} material={mat}><icosahedronGeometry args={[1,64]}/></mesh>}
-export default function Blob({p}:{p:RefObject<number>}){
-return<Canvas dpr={[1,2]} camera={{position:[0,0,4.5],fov:40}}><Shape p={p}/></Canvas>}
+export default function Blob({p,on=true}:{p:RefObject<number>;on?:boolean}){
+return<Canvas frameloop={on?"always":"never"} dpr={[1,1.5]} camera={{position:[0,0,4.5],fov:40}}><Shape p={p}/></Canvas>}

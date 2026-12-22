@@ -1,4 +1,4 @@
-export const site={name:"Cidowave",email:"hello@cidowave.com",cal:"https://cal.com/cidowave/free-consultation"};
+export const site={name:"Cidowave",email:"hello@cidowave.com",cal:"https://cal.com/your-name/intro"};
 export const services=[
 {slug:"web-design",title:"Website *Design & Development*",h:["Website","& *Development*"],desc:"Your website is your best salesperson. We design and build fast, modern, mobile-first websites that explain what you do clearly and turn visitors into enquiries and bookings."},
 {slug:"product-photography",title:"Product *Photography*",h:["Product","*Photography*"],desc:"Great products deserve great pictures. We shoot clean, consistent product photography for your website, catalogue and ads, so your offer looks as good as it really is."},
