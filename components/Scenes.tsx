@@ -14,10 +14,9 @@ const px=(s:number)=>`max(${s}vw,${(s*.3+.8).toFixed(1)}rem)`;
 function Layer({back,i,ready}:{back:boolean;i:number;ready:boolean}){
 return<div aria-hidden className={`pointer-events-none absolute inset-0 ${back?"z-0":"z-20"}`}>
 {hero.map((g,k)=>g.map((p,j)=>!!p.b===back&&<span key={`${k}-${j}`} className="absolute whitespace-nowrap font-light leading-none tracking-tight" style={{left:`${p.x}%`,top:`${p.y}%`,fontSize:px(p.s),color:p.c,transform:"translate(-50%,-50%)"}}><Letters text={p.t} on={ready&&k===i} delay={j*350} step={45}/></span>))}</div>}
-function Rings({k}:{k:number}){return<svg viewBox="-100 -100 200 200" aria-hidden fill="none" stroke="#4a5cff" strokeWidth=".2" className="absolute inset-0 h-full w-full">{Array.from({length:9},(_,j)=><ellipse key={j} rx={95} ry={Math.max(6,95-j*(k+1)*2.2)} transform={`rotate(${j*(k+1)*9})`}/>)}</svg>}
 function Scene({i,show=true}:{i:number;show?:boolean}){
-return<><div aria-hidden className="absolute h-[140vmin] w-[140vmin]" style={{opacity:show?1:0,transform:`scale(${show?1:.7}) rotate(${i*12}deg)`,transition:"opacity 1s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)",willChange:"transform,opacity"}}>
-{[0,1,2,3,4,5].map(k=><div key={k} className="absolute inset-0" style={{opacity:k===Math.min(i,5)?1:0,transition:"opacity 1s ease"}}><Rings k={k}/></div>)}</div>
+return<><svg viewBox="-100 -100 200 200" className="absolute h-[140vmin] w-[140vmin]" aria-hidden fill="none" stroke="#4a5cff" strokeWidth=".2" style={{opacity:show?1:0,transform:`scale(${show?1:.7})`,transition:"all 1.1s cubic-bezier(.2,.7,.2,1)"}}>
+{Array.from({length:9},(_,k)=><ellipse key={k} rx={95} ry={Math.max(6,95-k*(i+1)*2.2)} style={{transform:`rotate(${k*(i+1)*9}deg)`,transition:"all 1.2s cubic-bezier(.2,.7,.2,1)"}}/>)}</svg>
 {steps.map((s,k)=><p key={s} aria-hidden={k!==i} className="absolute text-[clamp(3rem,10vw,8rem)] text-white"><Letters text={k%2?`*${s}*`:s} on={show&&k===i} step={60}/></p>)}</>}
 export function Hero(){
 const T=hero.length;const{ref,p,i}=useScene(T+steps.length+2);
